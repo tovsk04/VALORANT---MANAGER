@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131d">
+<title>VALORANT Manager — Liga Americas</title>
+<style>
+:root{--bg:#0b0e16;--panel:#151a27;--panel2:#1c2333;--line:#2b3448;--text:#f3f5fb;--muted:#9ca8bd;--red:#ff4655;--green:#55d69e;--gold:#f4c76b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% -10%,#32202c 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:22px max(18px,calc((100vw - 1100px)/2));border-bottom:1px solid var(--line);background:#0c1019eF;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:12px}.mark{background:var(--red);width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:20px;clip-path:polygon(0 0,100% 0,100% 72%,72% 100%,0 100%)}
+h1{font-size:18px;margin:0;letter-spacing:.04em}header p{margin:2px 0 0;color:var(--muted);font-size:12px}
+main{max-width:1100px;margin:24px auto;padding:0 16px 60px}.hero{padding:24px;border:1px solid #57303a;border-radius:18px;background:linear-gradient(115deg,#261923,#171b29 60%,#172235);display:flex;justify-content:space-between;gap:18px;align-items:center}.eyebrow{color:#ff8790;text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.15em}.hero h2{font-size:clamp(24px,5vw,38px);line-height:1.05;margin:8px 0}.hero p{color:#c0c8d8;margin:0;max-width:620px}.pill{border:1px solid #6c3a45;color:#ffb3ba;padding:8px 12px;border-radius:99px;font-size:12px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:8px;overflow:auto;margin:20px 0 14px}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:10px 15px;border-radius:10px;white-space:nowrap;cursor:pointer}.tab.active{background:#3a202a;border-color:#8e3946;color:white}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.card h3{margin:0 0 12px;font-size:16px}.muted{color:var(--muted)}.teamlist{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.team{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;display:flex;align-items:center;gap:9px;min-width:0}.crest{width:32px;height:32px;border-radius:9px;background:#303b52;display:grid;place-items:center;font-weight:900;font-size:12px;flex-shrink:0}.team strong{display:block;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.team small{color:var(--muted);font-size:11px}.tag{margin-left:auto;font-size:10px;color:var(--gold);border:1px solid #69552f;padding:3px 6px;border-radius:6px}
+button,.btn{border:0;border-radius:10px;background:var(--red);color:white;padding:11px 15px;font-weight:750;cursor:pointer}button:disabled{opacity:.35;cursor:not-allowed}.secondary{background:#273247;border:1px solid #3b4962}.success{background:#176448}.danger{background:#572631}
+input,select{width:100%;background:#0e1420;border:1px solid var(--line);color:white;padding:10px;border-radius:9px;margin:5px 0 10px}label{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px 7px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:11px;text-transform:uppercase}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.rank{color:var(--muted);width:22px}.teamname{font-weight:700}.human{color:var(--gold);font-size:10px}
+.match{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.match:last-child{border:0}.versus{font-weight:750;flex:1}.score{color:var(--gold);font-weight:800;white-space:nowrap}.small{font-size:11px;color:var(--muted)}.notice{background:#202b3b;border:1px solid #394a65;border-radius:10px;padding:12px;color:#c6d4e9;font-size:12px;margin-top:12px}.hidden{display:none!important}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.empty{text-align:center;padding:25px;color:var(--muted)}
+footer{text-align:center;color:var(--muted);font-size:11px;margin-top:22px}
+@media(max-width:720px){.hero{display:block}.pill{display:inline-block;margin-top:14px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.teamlist{grid-template-columns:1fr}header{padding:14px 16px}}
+</style></head>
+<body>
+<header><div class="brand"><div class="mark">V</div><div><h1>VALORANT MANAGER</h1><p>LIGA PRIVADA · AMERICAS · TEMPORADA 01</p></div></div></header>
+<main>
+<section class="hero"><div><div class="eyebrow">Sua liga começa aqui</div><h2>Construa. Escale. Domine.</h2><p>Uma temporada de 12 organizações, confrontos em MD3 e uma tabela para acompanhar a corrida aos playoffs.</p></div><div class="pill">12 EQUIPES · BO3 · DIFICULDADE NORMAL</div></section>
+<div class="stats"><div class="stat"><b id="weekStat">1/11</b><span>Rodada atual</span></div><div class="stat"><b id="playedStat">0</b><span>Partidas concluídas</span></div><div class="stat"><b>12</b><span>Organizações</span></div><div class="stat"><b>8</b><span>Vagas nos playoffs</span></div></div>
+<nav class="tabs"><button class="tab active" data-tab="home">Visão geral</button><button class="tab" data-tab="table">Classificação</button><button class="tab" data-tab="matches">Calendário</button><button class="tab" data-tab="manage">Minha organização</button></nav>
+<section id="home" class="view">
+<div class="grid"><div class="card"><h3>Organizações da liga</h3><div class="teamlist" id="teams"></div></div><div class="card"><h3>Próximo confronto</h3><div id="nextMatch"></div><div class="notice">Protótipo jogável local: resultados e progresso ficam salvos neste navegador. A sincronização entre dois celulares será adicionada na etapa multiplayer.</div><div class="actions"><button id="simulateNext">Simular próxima partida</button><button class="secondary" id="simulateRound">Simular rodada inteira</button></div></div></div>
+</section>
+<section id="table" class="view hidden"><div class="card"><h3>Classificação — fase regular</h3><div id="standings"></div></div></section>
+<section id="matches" class="view hidden"><div class="card"><h3>Calendário da temporada</h3><div id="schedule"></div></div></section>
+<section id="manage" class="view hidden"><div class="grid"><div class="card"><h3>Identidade da organização</h3><label>Seu time</label><select id="myTeam"></select><label>Nome da sua organização</label><input id="myName" maxlength="22" placeholder="Ex.: NEXUS"><label>Nome do seu amigo (organização rival)</label><input id="friendName" maxlength="22" placeholder="Ex.: LOUD"><div class="actions"><button id="saveNames">Salvar organizações</button></div><p class="small">Nesta versão, os dois times humanos são identificados na liga, mas ainda não há contas separadas nem sincronização online.</p></div><div class="card"><h3>Salvar e reiniciar</h3><p class="muted">O progresso é salvo automaticamente neste navegador.</p><div class="actions"><button class="secondary" id="export">Exportar save</button><button class="danger" id="reset">Reiniciar temporada</button></div><p class="small">Guarde o arquivo exportado para ter uma cópia de segurança.</p></div></div></section>
+<footer>Projeto independente de fãs. Não afiliado à Riot Games. Nomes de equipes fictícios.</footer>
+</main>
+<script>
+const defaults=["NEXUS","LOUD","Sentinels","Cloud9","NRG","100 Thieves","KRÜ","Leviatán","FURIA","MIBR","G2 Esports","Evil Geniuses"];
+const initials=n=>n.slice(0,2).toUpperCase();
+function makeSchedule(){let arr=Array.from({length:12},(_,i)=>i), rounds=[];for(let r=0;r<11;r++){let games=[];for(let i=0;i<6;i++)games.push([arr[i],arr[11-i]]);rounds.push(games);arr=[arr[0],arr[11],...arr.slice(1,11)];}return rounds;}
+function fresh(){return {names:[...defaults],my:0,friend:1,rounds:makeSchedule(),results:{},round:0};}
+let state;try{state=JSON.parse(localStorage.getItem("vctm_save"))||fresh()}catch(e){state=fresh()}
+function save(){localStorage.setItem("vctm_save",JSON.stringify(state));render()}
+function resultKey(r,g){return r+"-"+g}
+function played(){return Object.keys(state.results).length}
+function stats(){return state.names.map((name,i)=>({i,name,w:0,l:0,mw:0,ml:0,pts:0}));}
+function standings(){let s=stats();state.rounds.forEach((round,r)=>round.forEach((pair,g)=>{let x=state.results[resultKey(r,g)];if(!x)return;let a=s[pair[0]],b=s[pair[1]];a.mw+=x[0];a.ml+=x[1];b.mw+=x[1];b.ml+=x[0];if(x[0]>x[1]){a.w++;b.l++;a.pts+=3}else{b.w++;a.l++;b.pts+=3}}));return s.sort((a,b)=>b.pts-a.pts|| (b.mw-b.ml)-(a.mw-a.ml)||b.mw-a.mw);}
+function sim(a,b){let ra=70+Math.random()*25,rb=70+Math.random()*25,sa=0,sb=0;while(sa<2&&sb<2){let p=ra/(ra+rb);if(Math.random()<p)sa++;else sb++;}return [sa,sb];}
+function simGame(r,g){let k=resultKey(r,g);if(!state.results[k])state.results[k]=sim(...state.rounds[r][g]);}
+function simNext(){for(let r=0;r<11;r++)for(let g=0;g<6;g++)if(!state.results[resultKey(r,g)]){simGame(r,g);state.round=Math.min(10,r);save();return;}}
+function simRound(){let r=state.round;for(let g=0;g<6;g++)simGame(r,g);state.round=Math.min(10,r+1);save();}
+function render(){document.getElementById("weekStat").textContent=Math.min(11,state.round+1)+"/11";document.getElementById("playedStat").textContent=played()+"/66";
+document.getElementById("teams").innerHTML=state.names.map((n,i)=>`<div class="team"><div class="crest">${initials(n)}</div><div style="min-width:0"><strong>${esc(n)}</strong><small>${i===state.my?"Sua organização":i===state.friend?"Organização do amigo":"Equipe controlada pela IA"}</small></div>${i===state.my||i===state.friend?'<span class="tag">HUMANO</span>':''}</div>`).join("");
+let next=null;for(let r=0;r<11&&!next;r++)for(let g=0;g<6;g++)if(!state.results[resultKey(r,g)]){next={r,g,p:state.rounds[r][g]};break}
+document.getElementById("nextMatch").innerHTML=next?`<div class="small">RODADA ${next.r+1} · PARTIDA ${next.g+1}</div><div style="font-size:19px;font-weight:800;margin:12px 0">${esc(state.names[next.p[0]])} <span class="muted">vs</span> ${esc(state.names[next.p[1]])}</div><div class="small">Melhor de 3 mapas · simulação automática</div>`:'<div class="empty">Temporada concluída! Veja a classificação.</div>';
+let s=standings();document.getElementById("standings").innerHTML=`<table><thead><tr><th>#</th><th>Equipe</th><th class="num">V</th><th class="num">D</th><th class="num">Pts</th></tr></thead><tbody>${s.map((t,i)=>`<tr><td class="rank">${i+1}</td><td class="teamname">${esc(t.name)} ${t.i===state.my||t.i===state.friend?'<span class="human">HUMANO</span>':''}</td><td class="num">${t.w}</td><td class="num">${t.l}</td><td class="num"><b>${t.pts}</b></td></tr>`).join("")}</tbody></table><p class="small">Os oito primeiros avançam aos playoffs (fase eliminatória será adicionada em uma próxima versão).</p>`;
+let sched=state.rounds.map((round,r)=>`<h3 style="margin:18px 0 5px">Rodada ${r+1} ${r===state.round?'<span class="human">· ATUAL</span>':''}</h3>`+round.map((p,g)=>{let x=state.results[resultKey(r,g)];return `<div class="match"><span class="versus">${esc(state.names[p[0]])} <span class="muted">vs</span> ${esc(state.names[p[1]])}</span>${x?`<span class="score">${x[0]}–${x[1]}</span>`:`<span class="small">Aguardando</span>`}</div>`}).join("")).join("");
+document.getElementById("schedule").innerHTML=sched;
+document.getElementById("myTeam").innerHTML=state.names.map((n,i)=>`<option value="${i}" ${i===state.my?"selected":""}>${esc(n)}</option>`).join("");document.getElementById("myName").value=state.names[state.my];document.getElementById("friendName").value=state.names[state.friend];
+document.getElementById("simulateNext").disabled=played()===66;document.getElementById("simulateRound").disabled=played()===66;
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll(".view").forEach(x=>x.classList.toggle("hidden",x.id!==b.dataset.tab));});
+document.getElementById("simulateNext").onclick=simNext;document.getElementById("simulateRound").onclick=simRound;
+document.getElementById("saveNames").onclick=()=>{let i=+document.getElementById("myTeam").value,friend=(i===state.friend?(i+1)%12:state.friend);state.my=i;state.friend=friend;let a=document.getElementById("myName").value.trim(),b=document.getElementById("friendName").value.trim();if(a)state.names[i]=a;if(b)state.names[friend]=b;save();alert("Organizações salvas!");};
+document.getElementById("reset").onclick=()=>{if(confirm("Apagar a temporada atual e começar de novo?")){state=fresh();save();}};
+document.getElementById("export").onclick=()=>{let blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="valorant-manager-save.json";a.click();URL.revokeObjectURL(a.href);};
+render();
+</script></body></html>
